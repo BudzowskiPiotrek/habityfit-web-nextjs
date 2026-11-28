@@ -6,7 +6,7 @@ export const publicNavigation: SidebarItem[] = [
     icon: "",
     href: "/cv",
   },
-  // { label: "HabityFit (mi app)", icon: "", href: "/habityfit", enabled: false },
+  { label: "HabityFit (mi app)", icon: "", href: "/habityfit" },
   {
     label: "Backend .NET",
     icon: "",

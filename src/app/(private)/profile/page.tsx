@@ -1,12 +1,6 @@
 "use client";
 import { useAuth } from "@/features/auth";
 import { Button } from "@/shared/components";
-import { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "Perfil",
-  description: "Perfil.",
-};
 
 export default function ProfilePage() {
   const { user, logout } = useAuth();

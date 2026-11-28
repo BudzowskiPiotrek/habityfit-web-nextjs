@@ -4,7 +4,8 @@ import { AppProviders } from "@/providers/AppProviders";
 import { themeScript } from "@/shared/theme/lib/themeScript";
 
 export const metadata: Metadata = {
-  title: "Piotrek · piobudev · Desarrollador .NET | Portfolio & HabityFit",
+  title:
+    "Piotrek Budzowski · piobudev · Desarrollador .NET | Portfolio & HabityFit",
   description:
     "Desarrollador .NET en Málaga. Portfolio, diario de desarrollo en vídeo y HabityFit, mi app de entrenamiento.",
 };
